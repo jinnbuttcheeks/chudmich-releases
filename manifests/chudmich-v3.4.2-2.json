@@ -1,0 +1,8 @@
+{
+  "versionName": "3.4.2-chudmich.2",
+  "versionCode": 3040301,
+  "apkUrl": "https://github.com/jinnbuttcheeks/chudmich-releases/releases/download/chudmich-v3.4.2-2/chudmich-3.4.2-2.apk",
+  "sha256": "9763dc10bdeab6aecb7206b3863dee933f2051ec0720b3d3ed7bed0cb21665a7",
+  "size": 102795044,
+  "notes": "- In-app updates: Settings > App updates, plus a quiet check when the app starts.\n- Smoother motion: the app asks Android for the screen's highest refresh rate (120 Hz on supported phones).\n- Smoother details swipe-up and memory opening.\n- Fixes from newer Immich versions: memories ignore extra fast taps, memory order matches the server, closing a photo scrolls the timeline to it, big neighbour photos preload only their preview, leaner thumbnail tiles, image memory released sooner, no crash on relative server redirects."
+}
